@@ -17,6 +17,7 @@ never depends on a domain renewal). Every Play listing's privacy link should poi
 | Kolam Icons | - | `https://apravint.github.io/privacy/kolam-icons/` |
 | Kolam Launcher | - | `https://apravint.github.io/privacy/kolam-launcher/` |
 | Rangoli & Tattoo Designs | - | `https://apravint.github.io/privacy/rangoli-tattoo/` |
+| Kolam Line Art Watch Face, Tattoo Mandala Watch Face | - | `https://apravint.github.io/privacy/watch-faces/` |
 | Sensi Pro | `/sensi/privacy/` | `https://apravint.github.io/privacy/sensi/` |
 | Site Report | `/sitereport/privacy/` | `https://apravint.github.io/privacy/sitereport/` |
 | Rent Book | `/rentbook/privacy/` | `https://apravint.github.io/privacy/rentbook/` |
