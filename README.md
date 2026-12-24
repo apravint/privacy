@@ -14,6 +14,7 @@ never depends on a domain renewal). Every Play listing's privacy link should poi
 | Age Calculator | `/tools/age/privacy/` | `https://apravint.github.io/privacy/age/` |
 | Passport Photo Maker | `/tools/passport/privacy/` | `https://apravint.github.io/privacy/passport/` |
 | Puthagam | `/tools/puthagam/privacy/` | `https://apravint.github.io/privacy/puthagam/` |
+| Dotlight | - | `https://apravint.github.io/privacy/dotlight/` |
 | Kolam Icons | - | `https://apravint.github.io/privacy/kolam-icons/` |
 | Kolam Launcher | - | `https://apravint.github.io/privacy/kolam-launcher/` |
 | Rangoli & Tattoo Designs | - | `https://apravint.github.io/privacy/rangoli-tattoo/` |
