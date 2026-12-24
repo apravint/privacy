@@ -24,6 +24,12 @@ never depends on a domain renewal). Every Play listing's privacy link should poi
 | Rent Book | `/rentbook/privacy/` | `https://apravint.github.io/privacy/rentbook/` |
 | Tamil Widgets | `/tamilwidgets/privacy/` | `https://apravint.github.io/privacy/tamil-widgets/` |
 
+## Terms of service
+
+One page for every app: `terms/index.html`, at **https://apravint.github.io/privacy/terms/**. It is the link for
+Play Console → App content → "App-level trader status and Terms of Service". Check it still fits when an app gets
+accounts, subscriptions or a new kind of advice.
+
 ## Changing a policy
 
 Edit `<slug>/index.html`, update its "Last updated" line, commit and push. GitHub Pages publishes it in a minute.
