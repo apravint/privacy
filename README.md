@@ -20,6 +20,7 @@ never depends on a domain renewal). Every Play listing's privacy link should poi
 | Rangoli & Tattoo Designs | - | `https://apravint.github.io/privacy/rangoli-tattoo/` |
 | Good Hour Watch: Nalla Neram | - | `https://apravint.github.io/privacy/good-hour-watch/` |
 | Kolam Line Art Watch Face, Tattoo Mandala Watch Face | - | `https://apravint.github.io/privacy/watch-faces/` |
+| On Call: Linux Practice | - | `https://apravint.github.io/privacy/oncall/` |
 | Sensi Pro | `/sensi/privacy/` | `https://apravint.github.io/privacy/sensi/` |
 | Site Report | `/sitereport/privacy/` | `https://apravint.github.io/privacy/sitereport/` |
 | Rent Book | `/rentbook/privacy/` | `https://apravint.github.io/privacy/rentbook/` |
